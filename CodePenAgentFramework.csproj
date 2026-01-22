@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <Version>1.0.0</Version>
+    <Authors>CodePen Agent Framework</Authors>
+    <Description>CodePen integration toolkit for AI/LLM systems. Provides tools for creating CodePen pens, generating embeds, accessing OEmbed data, and using URL extensions.</Description>
+    <PackageTags>codepen;ai;llm;agents;semantic-kernel;openai</PackageTags>
+    <RepositoryUrl>https://github.com/your-repo/codepen-agent-framework</RepositoryUrl>
+    <License>MIT</License>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Agents.AI" Version="1.0.0-preview.260121.1" />
+    <PackageReference Include="Microsoft.Agents.AI.OpenAI" Version="1.0.0-preview.260121.1" />
+    <PackageReference Include="System.Text.Json" Version="8.0.0" />
+  </ItemGroup>
+
+</Project>
